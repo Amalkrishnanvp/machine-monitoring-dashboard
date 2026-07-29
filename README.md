@@ -42,3 +42,7 @@ npm run dev
 - Implement user authentication and role-based access control.
 - Add functionality to create, edit, and delete machines.
 - Display historical machine data and analytics using charts.
+
+## AI Usage
+
+AI tools (ChatGPT and DeepSeek) were used for guidance, debugging, and documentation. The final implementation, integration, testing, and submission were completed by me.
